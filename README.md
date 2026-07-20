@@ -142,13 +142,13 @@ Published
 ## Repository Structure
 campus-information-management-system/
 
-├── frontend/ # Next.js application
-├── backend/ # Express API server
-├── docs/ # Project documentation
-├── .github/ # GitHub configurations
-├── README.md
-├── CONTRIBUTING.md
-└── .gitignore
+- ├── frontend/ # Next.js application
+- ├── backend/ # Express API server
+- ├── docs/ # Project documentation
+- ├── .github/ # GitHub configurations
+- ├── README.md
+- ├── CONTRIBUTING.md
+- └── .gitignore
 
 
 ---
@@ -185,9 +185,9 @@ The following features are currently outside the project scope:
 
 ## Team
 
-Nirdesh Timilsina
-Prabesh Bastola
-Satyam Lamsal
-Shristi Pokharel
-Shruti Maharjan
-Swarnima Khadka
+- Nirdesh Timilsina
+- Prabesh Bastola
+- Satyam Lamsal
+- Shristi Pokharel
+- Shruti Maharjan
+- Swarnima Khadka
